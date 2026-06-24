@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0B1F3A;
+  --color-slate: #1F3A5F;
+  --color-bg: #F3F5F7;
+  --color-gold: #C9A227;
+  --color-success: #1F8A5F;
+  --color-alert: #D65A4A;
+  --color-text: #11202E;
+  --color-border: #DDE1E7;
+  --color-muted: #64748B;
+  --color-surface: #FFFFFF;
+  --color-surface-raised: #F8FAFC;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --shadow-card: 0 1px 3px rgba(11,31,58,0.06);
+  --shadow-dropdown: 0 4px 16px rgba(11,31,58,0.12);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+  color: #11202E;
+  background-color: #F3F5F7;
+  -webkit-font-smoothing: antialiased;
+}
+
+body { margin: 0; min-height: 100vh; }
+
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+
+/* Focus */
+:focus-visible { outline: 2px solid #C9A227; outline-offset: 2px; border-radius: 3px; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #CBD2D9; border-radius: 3px; }
+
+/* Typography helpers */
+.font-display { font-family: var(--font-display); }
+.font-mono { font-family: var(--font-mono); }
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
